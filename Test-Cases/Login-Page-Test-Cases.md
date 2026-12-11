@@ -10,7 +10,7 @@ Manual Functional Testing
 
 | Test Case ID | Test Scenario | Expected Result | Status |
 |---|---|---|---|
-| TC_001 | Login with valid credentials | Login successful | Not Executed |
+| TC_001 | Login with valid credentials | Login successful | Pass |
 | TC_002 | Login with invalid password | Error message displayed | Not Executed |
 | TC_003 | Login with invalid username | Login rejected | Not Executed |
 | TC_004 | Leave username empty | Validation message displayed | Not Executed |
