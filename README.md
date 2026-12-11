@@ -17,7 +17,9 @@ Testing Projects
 API Testing Documentation
 
 Career Objective
+
 Seeking an opportunity as a Software Tester, QA Engineer or Manual Test Engineer.
 
 Author
+
 Shreya Bedge
